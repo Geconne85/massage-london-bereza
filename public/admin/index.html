@@ -691,15 +691,18 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(content)
         });
+        const d = await r.json().catch(() => ({}));
         if (r.ok) {
           showToast('✓ Saved draft content!');
           setStatus('✓ Draft saved to repository. Ready to publish live.', 'ok');
         } else {
-          showToast('❌ Save failed', 'err');
-          setStatus('❌ Save draft failed.', 'err');
+          const errMsg = d.error || 'Save failed';
+          showToast('❌ ' + errMsg, 'err');
+          setStatus('❌ Save draft failed: ' + errMsg, 'err');
         }
       } catch (e) {
-        showToast('❌ Network error', 'err');
+        showToast('❌ Network error: ' + e.message, 'err');
+        setStatus('❌ Network error.', 'err');
       }
     }
 
@@ -711,14 +714,18 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ path, value })
         });
+        const d = await r.json().catch(() => ({}));
         if (r.ok) {
           showToast('✓ Field updated!');
           setStatus('✓ Field saved to GitHub.', 'ok');
         } else {
-          showToast('❌ Save failed', 'err');
+          const errMsg = d.error || 'Save failed';
+          showToast('❌ ' + errMsg, 'err');
+          setStatus('❌ Save failed: ' + errMsg, 'err');
         }
       } catch (e) {
-        showToast('❌ Network error', 'err');
+        showToast('❌ Network error: ' + e.message, 'err');
+        setStatus('❌ Network error.', 'err');
       }
     }
 
@@ -801,11 +808,11 @@
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ name: webpName, content: base64Data })
           });
-          const d = await r.json();
+          const d = await r.json().catch(() => ({}));
           if (d.ok) {
             showToast('✓ Uploaded ' + webpName);
           } else {
-            showToast('❌ Upload failed for ' + webpName, 'err');
+            showToast('❌ Upload failed for ' + webpName + ': ' + (d.error || 'Unknown error'), 'err');
           }
         } catch (e) {
           showToast('❌ Error: ' + e.message, 'err');
@@ -843,15 +850,15 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ name, content: base64Data })
         });
-        const d = await r.json();
+        const d = await r.json().catch(() => ({}));
         if (d.ok) {
           showToast('✓ Image replaced successfully!');
           const imgEl = document.querySelector(`#img-${CSS.escape(name)} .thumb`);
           if (imgEl) imgEl.src = `/images/${name}?t=${Date.now()}`;
           setStatus('✓ Image replaced.', 'ok');
         } else {
-          showToast('❌ Replacement failed', 'err');
-          setStatus('❌ Image replace failed.', 'err');
+          showToast('❌ Replacement failed: ' + (d.error || 'Unknown error'), 'err');
+          setStatus('❌ Image replace failed: ' + (d.error || 'Unknown error'), 'err');
         }
       } catch(e) {
         showToast('❌ Error: ' + e.message, 'err');
@@ -863,13 +870,14 @@
       setStatus('🗑 Deleting image…', 'busy');
       try {
         const r = await fetch(`/api/admin?action=delete&name=${encodeURIComponent(name)}`, { method: 'DELETE' });
+        const d = await r.json().catch(() => ({}));
         if (r.ok) {
           showToast('🗑 Image deleted from Git repository.');
           const card = document.getElementById(`img-${CSS.escape(name)}`);
           if (card) card.remove();
           setStatus('✓ Image deleted.', 'ok');
         } else {
-          showToast('❌ Delete failed', 'err');
+          showToast('❌ Delete failed: ' + (d.error || 'Unknown error'), 'err');
         }
       } catch (e) {
         showToast('❌ Error: ' + e.message, 'err');
@@ -1279,16 +1287,16 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ path: currentEditPage, html })
         });
-        const d = await r.json();
+        const d = await r.json().catch(() => ({}));
         if (d.ok) {
           showToast('✓ HTML Page successfully updated in Git!');
           document.getElementById('pageEditorCard').style.display = 'none';
           setStatus('✓ Page code updated. Rebuild to take live.', 'ok');
         } else {
-          showToast('❌ Save failed: ' + d.error, 'err');
+          showToast('❌ Save failed: ' + (d.error || 'Unknown error'), 'err');
         }
       } catch (e) {
-        showToast('❌ Connection error', 'err');
+        showToast('❌ Connection error: ' + e.message, 'err');
       }
     }
 
