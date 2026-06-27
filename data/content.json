@@ -10,9 +10,9 @@
     "domain": "massage-london-bereza.vercel.app"
   },
   "homepage": {
-    "heroSubtitle": "London's Premier Mobile Massage",
-    "heroTitle": "Clinical Massage Therapy, <em>Delivered</em> to Your Door",
-    "heroDesc": "Outcome-driven deep tissue, Swedish, hot stone, aromatherapy, sensual & sports massage by Iryna Bereza — 10+ years of clinical experience. Same-day availability across Central London.",
+    "heroSubtitle": "London's Premier Massage Clinics",
+    "heroTitle": "Clinical Massage Therapy in <em>Shoreditch & Marylebone</em>",
+    "heroDesc": "Outcome-driven deep tissue, Swedish, hot stone, aromatherapy, sensual & sports massage by Iryna Bereza — 10+ years of clinical experience. Same-day availability in our premium London clinics.",
     "heroImage": "/images/hero-massage-3d.png",
     "stats": [
       {
@@ -152,47 +152,43 @@
   "faq": [
     {
       "q": "What happens during my first massage session?",
-      "a": "Your therapist arrives with premium organic oils and fresh linens. Please note: we do not provide a massage table — the session takes place on your bed, sofa, or a surface you provide. After a brief consultation about your needs, the treatment begins. Afterwards, you receive personalised aftercare recommendations."
+      "a": "When you arrive at our clinic, you will receive a brief consultation about your needs. The treatment takes place in our private, luxury therapy room. Afterwards, you receive personalised aftercare recommendations."
     },
     {
-      "q": "Is it safe having a therapist come to my home?",
-      "a": "Yes. Iryna Bereza is DBS-checked, fully insured with professional indemnity coverage, and has 10+ years of clinical experience. Professional boundaries are maintained without exception."
+      "q": "Are the clinics private and secure?",
+      "a": "Yes. Both our Shoreditch and Marylebone clinics are located in secure, professional wellness buildings. Treatments are conducted in private, single-occupancy luxury therapy rooms with strict professional boundaries maintained at all times."
     },
     {
       "q": "Can I book a same-day massage in London?",
-      "a": "Yes. Same-day appointments are available 7 days a week across Central London. Book before 2pm for best same-day availability. Hours are 10am to 8pm daily."
+      "a": "Yes. Same-day appointments are available 7 days a week at our Shoreditch and Marylebone clinics. Book online or via WhatsApp."
     },
     {
-      "q": "How much does mobile massage cost in London?",
-      "a": "Most massages start from £120 per hour, £180 for 90 minutes, and £240 for 2 hours. Deep Tissue Massage is £90/hour. Divine Alignment is £200 (no fixed time). Minimum booking is 1 hour. Prices include travel within our local areas."
+      "q": "How much does a massage cost?",
+      "a": "Most massages start from £120 per hour, £180 for 90 minutes, and £240 for 2 hours. Divine Alignment is £200 (no fixed time). Minimum booking is 1 hour. Prices are all-inclusive at our clinic locations."
     },
     {
-      "q": "What areas of London do you serve?",
-      "a": "Our local areas (no travel fee): Kensington, Chelsea, Mayfair, Knightsbridge, Paddington, Canary Wharf, Notting Hill, Soho, City of London, South Kensington, Shoreditch, and Marylebone. For locations outside these areas, a transport fee applies."
+      "q": "Where are your clinics located?",
+      "a": "Our clinics are located at:\n1) Shoreditch: 2-4 Great Eastern St, London EC2A 3NW\n2) Marylebone: 209 Old Marylebone Rd, London NW1 5QT\nBoth locations have excellent transport links and private entry."
     },
     {
-      "q": "Do you charge for travel outside your local areas?",
-      "a": "Yes. Travel within our local areas (Kensington, Chelsea, Mayfair, Knightsbridge, Paddington, Canary Wharf, Notting Hill, Soho, City of London, South Kensington, Shoreditch, Marylebone) is included. For locations outside these areas, a transport fee will be quoted when you book."
+      "q": "Do you offer walk-ins?",
+      "a": "We operate strictly by appointment only to ensure privacy and adequate preparation for each client. Please book online or via WhatsApp before arriving."
     },
     {
-      "q": "Do you bring a massage table?",
-      "a": "No. We are a mobile massage service but we do not provide a massage table. The session takes place on your bed, sofa, or a flat surface you provide. This allows for a more natural, comfortable experience in your own space."
+      "q": "Do you provide professional massage tables?",
+      "a": "Yes. Both of our private clinic locations are fully equipped with premium, highly comfortable professional massage tables, fresh organic luxury linens, and organic essential oils."
     },
     {
       "q": "Does deep tissue massage hurt?",
-      "a": "Deep tissue work involves firm pressure that may produce moments of productive discomfort. It should never feel sharp or unbearable. Pressure is always negotiated."
-    },
-    {
-      "q": "Do you have two therapists for couples massage?",
-      "a": "Yes. The Bereza Method has two fully qualified, DBS-checked therapists. For couples massage, both arrive together. Each person receives a personalised treatment."
+      "a": "Deep tissue work involves firm pressure that may produce moments of productive discomfort. It should never feel sharp or unbearable. Pressure is always adjusted to your feedback."
     },
     {
       "q": "What are your working hours?",
-      "a": "We are available 7 days a week, 10am to 8pm."
+      "a": "We are available 7 days a week, 10am to 8pm, at both Shoreditch and Marylebone locations."
     },
     {
       "q": "What should I wear during the massage?",
-      "a": "Undress to your comfort level. You are covered by a professional drape at all times."
+      "a": "Undress to your comfort level. You are covered by a professional drape/sheet at all times, with only the active body part exposed."
     },
     {
       "q": "How often should I book a massage?",
@@ -201,139 +197,69 @@
     {
       "q": "What is the cancellation policy?",
       "a": "12+ hours before: full refund. Within 12 hours: 50% charge. No-shows: charged in full."
-    },
-    {
-      "q": "Can you come to my hotel?",
-      "a": "Absolutely. We regularly deliver massage treatments in hotels and serviced apartments across Central London."
-    },
-    {
-      "q": "What are the boundaries for sensual massage?",
-      "a": "Sensual massage is a professional therapeutic service focused on deep relaxation and body awareness. Professional boundaries are discussed before the session and respected throughout."
-    },
-    {
-      "q": "Is divine alignment massage a religious practice?",
-      "a": "No. It is a holistic wellness treatment accessible to all beliefs and backgrounds."
     }
   ],
   "reviews": [
     {
       "name": "James C.",
-      "location": "Kensington · Deep Tissue",
+      "location": "Marylebone · Deep Tissue",
       "text": "Iryna completely transformed my chronic neck pain after just two sessions."
     },
     {
       "name": "Sarah H.",
-      "location": "Mayfair · Hot Stone",
+      "location": "Shoreditch · Hot Stone",
       "text": "Best massage I've ever had in London. Absolute heaven."
     },
     {
       "name": "Robert T.",
-      "location": "Chelsea · Couples",
-      "text": "Two therapists arrived perfectly on time. Unforgettable experience."
+      "location": "Marylebone · Couples",
+      "text": "Beautiful private clinics and extremely professional. Unforgettable experience."
     },
     {
       "name": "Emma L.",
-      "location": "Paddington · Swedish",
+      "location": "Shoreditch · Swedish",
       "text": "My sleep has improved dramatically since starting regular sessions."
     },
     {
       "name": "David M.",
-      "location": "Canary Wharf · Deep Tissue",
+      "location": "Shoreditch · Deep Tissue",
       "text": "Chronic shoulder pain fixed in three sessions."
     },
     {
       "name": "Priya K.",
-      "location": "Knightsbridge · Aromatherapy",
+      "location": "Marylebone · Aromatherapy",
       "text": "The aromatherapy massage was exactly what I needed for my stress."
     },
     {
       "name": "Marcus W.",
-      "location": "Soho · Sports",
+      "location": "Shoreditch · Sports",
       "text": "Essential for my marathon training recovery."
     },
     {
       "name": "Olivia S.",
-      "location": "Notting Hill · Sensual",
-      "text": "Very professional. Left feeling deeply relaxed and centered."
+      "location": "Marylebone · Sensual",
+      "text": "Very professional clinic. Left feeling deeply relaxed and centered."
     },
     {
       "name": "Thomas R.",
-      "location": "Kensington · Divine Alignment",
+      "location": "Shoreditch · Divine Alignment",
       "text": "Transformative. A profound sense of peace."
     }
   ],
   "areas": [
     {
-      "slug": "massage-therapist-kensington",
-      "name": "Kensington",
-      "postcode": "W8",
-      "nearby": "Chelsea, Knightsbridge, Notting Hill"
-    },
-    {
-      "slug": "massage-therapist-chelsea",
-      "name": "Chelsea",
-      "postcode": "SW3",
-      "nearby": "Kensington, Knightsbridge, South Kensington"
-    },
-    {
-      "slug": "massage-therapist-mayfair",
-      "name": "Mayfair",
-      "postcode": "W1",
-      "nearby": "Soho, Paddington, Knightsbridge"
-    },
-    {
-      "slug": "massage-therapist-paddington",
-      "name": "Paddington",
-      "postcode": "W2",
-      "nearby": "Mayfair, Notting Hill, Marylebone"
-    },
-    {
-      "slug": "massage-therapist-canary-wharf",
-      "name": "Canary Wharf",
-      "postcode": "E14",
-      "nearby": "City of London, Shoreditch"
-    },
-    {
-      "slug": "massage-therapist-knightsbridge",
-      "name": "Knightsbridge",
-      "postcode": "SW1/SW7",
-      "nearby": "Kensington, Chelsea, Mayfair"
-    },
-    {
-      "slug": "massage-therapist-notting-hill",
-      "name": "Notting Hill",
-      "postcode": "W11",
-      "nearby": "Kensington, Paddington, Mayfair"
-    },
-    {
-      "slug": "massage-therapist-soho",
-      "name": "Soho",
-      "postcode": "W1",
-      "nearby": "Mayfair, Paddington, City of London"
-    },
-    {
-      "slug": "massage-therapist-city-of-london",
-      "name": "City of London",
-      "postcode": "EC1-EC4",
-      "nearby": "Soho, Canary Wharf, Shoreditch"
-    },
-    {
-      "slug": "massage-therapist-south-kensington",
-      "name": "South Kensington",
-      "postcode": "SW5/SW7",
-      "nearby": "Kensington, Chelsea, Knightsbridge"
-    },
-    {
       "slug": "massage-therapist-shoreditch",
       "name": "Shoreditch",
-      "postcode": "E1/EC2",
-      "nearby": "City of London, Canary Wharf, Soho"
+      "postcode": "EC2A 3NW",
+      "nearby": "City of London, Old Street, Liverpool Street",
+      "address": "2-4 Great Eastern St, London EC2A 3NW"
     },
     {
       "slug": "massage-therapist-marylebone",
       "name": "Marylebone",
-      "postcode": "W1/NW1",
-      "nearby": "Paddington, Mayfair, Soho"
+      "postcode": "NW1 5QT",
+      "nearby": "Paddington, Baker Street, Edgware Road",
+      "address": "209 Old Marylebone Rd, London NW1 5QT"
     }
   ],
   "popup": {
@@ -361,13 +287,13 @@
     }
   },
   "footer": {
-    "desc": "The Bereza Method delivers clinical-grade massage therapy to Central London's most discerning homes and hotels. Founder Iryna Bereza brings 10+ years of clinical experience to every session."
+    "desc": "The Bereza Method delivers clinical-grade massage therapy in our private London clinics. Founder Iryna Bereza brings 10+ years of clinical experience to every session."
   },
   "trustbar": {
     "items": [
       "10+ Years Experience",
       "Clinical Background",
-      "Same-Day Available",
+      "Private Premium Clinics",
       "Licensed & Insured"
     ]
   }
