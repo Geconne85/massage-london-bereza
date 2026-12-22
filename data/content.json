@@ -113,7 +113,7 @@
       "price90": "—",
       "price120": "£200",
       "shortDesc": "✦ SIGNATURE EXPERIENCE — A deep, intuitive bodywork journey with vocal toning. No fixed time. £200. Your body leads, I follow.",
-      "image": "/images/Firefly_GeminiFlash_Use-uploaded-photo-as-EXACT-face-reference--no-changes--no-aging--20---25-.-Slim-profes-417570.png"
+      "image": "/images/Firefly_Gemini-Flash_Professional-massage-therapist-woman-in-flowing-white-dress-uniform-performing-energy-417570.png"
     },
     {
       "id": "sports",
@@ -197,6 +197,14 @@
     {
       "q": "What is the cancellation policy?",
       "a": "12+ hours before: full refund. Within 12 hours: 50% charge. No-shows: charged in full."
+    },
+    {
+      "q": "What are the boundaries for sensual massage?",
+      "a": "Sensual massage is a professional therapeutic service focused on awakening the senses, deep relaxation, and body awareness. Professional boundaries are discussed before the session and respected throughout."
+    },
+    {
+      "q": "Is divine alignment massage a religious practice?",
+      "a": "No. Massage with Divine Alignment is a holistic wellness treatment accessible to all beliefs and backgrounds. It combines physical bodywork with energy balancing techniques to restore harmony between body, mind, and spirit."
     }
   ],
   "reviews": [
@@ -296,5 +304,13 @@
       "Private Premium Clinics",
       "Licensed & Insured"
     ]
+  },
+  "sections": {
+    "showcaseTitle": "Professional Body Massage in Private London Clinics",
+    "showcaseDesc": "10+ years of clinical experience. Same-day availability at our Shoreditch and Marylebone clinics.",
+    "hiw1": "WhatsApp +44 7704 503507 or book online.",
+    "hiw2": "Come to our Shoreditch or Marylebone clinic.",
+    "hiw3": "Focus on your specific tension areas.",
+    "hiw4": "Feel immediate physical and mental reset."
   }
 }

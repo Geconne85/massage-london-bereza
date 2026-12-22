@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
-Sitemap: https://theberezamethod.com/sitemap.xml
+Sitemap: https://massage-london-bereza.vercel.app/sitemap.xml
